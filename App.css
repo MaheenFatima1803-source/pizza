@@ -1,0 +1,51 @@
+.custom-nav-underline .nav-link {
+  color: #000000 !important;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.custom-nav-underline .nav-link:hover,
+.custom-nav-underline .nav-link.active {
+  color: #dc3545 !important;
+  border-bottom-color: #dc3545 !important;
+}
+.custom-card {
+  background-color: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 35px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.custom-card:hover {
+  background-color: #dc3545;
+  color: #ffffff;
+}
+
+.custom-card:hover .card-text {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.card-img-custom {
+  width: 75% !important;
+  margin: 0 auto;
+  display: block;
+}
+
+.btn-custom {
+  background-color: #dc3545 !important;
+  border-color: #dc3545 !important;
+  color: #ffffff !important;
+  border-radius: 50px !important;
+  padding: 10px 30px !important;
+  font-weight: bold;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background-color: #000000 !important;
+  border-color: #000000 !important;
+  color: #ffffff !important;
+}
+
